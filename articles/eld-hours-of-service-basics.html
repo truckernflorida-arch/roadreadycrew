@@ -14,8 +14,15 @@
  "mainEntityOfPage": "https://roadreadycrew.com/articles/eld-hours-of-service-basics.html",
  "url": "https://roadreadycrew.com/articles/eld-hours-of-service-basics.html",
  "datePublished": "2026-10-29",
- "dateModified": "2026-11-26",
- "image": "https://roadreadycrew.com/img/og.png",
+ "dateModified": "2026-12-01",
+ "image": {
+  "@type": "ImageObject",
+  "url": "https://roadreadycrew.com/img/og.png",
+  "width": 1200,
+  "height": 630
+ },
+ "inLanguage": "en-US",
+ "articleSection": "Driver Tips & Guides",
  "author": {
   "@type": "Organization",
   "name": "Road Ready Crew",
@@ -27,7 +34,9 @@
   "url": "https://roadreadycrew.com/",
   "logo": {
    "@type": "ImageObject",
-   "url": "https://roadreadycrew.com/img/apple-touch-icon.png"
+   "url": "https://roadreadycrew.com/img/apple-touch-icon.png",
+   "width": 180,
+   "height": 180
   }
  }
 }
@@ -58,11 +67,53 @@
  ]
 }
 </script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How many hours can a CDL driver drive per day?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For interstate property-carrying drivers, there is not one single hours-per-day number. After 10 consecutive hours off duty, you may drive a maximum of 11 hours, and you may not drive after the 14th consecutive hour from coming on duty. Off-duty time during the day does not extend that 14-hour window. You also may not keep driving if more than 8 hours of driving have passed without a consecutive 30-minute interruption. The 60/70-hour weekly limits still apply."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the ELD 30-minute break have to be off duty?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Under 49 CFR 395.3(a)(3)(ii), the 30-minute interruption can be off duty, sleeper berth, on-duty not driving, or a combination of those, as long as it is 30 minutes in a row. Short breaks cannot be added together. Drivers who qualify for a short-haul exception in 395.1(e)(1) or (e)(2) are excepted from this break requirement."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do Florida intrastate drivers follow the same 11- and 14-hour limits?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not if they operate a commercial motor vehicle solely in intrastate commerce and are not transporting hazardous material in amounts that require placarding. In that case, Florida law and FLHSMV set a 12-hour driving limit and a 16-hour window after 10 consecutive hours off duty, and a 70/80-hour weekly limit, except as provided in 49 CFR 395.1. Interstate work in Florida still follows the federal 11- and 14-hour rules."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who is exempt from using an ELD?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Drivers who qualify for a short-haul exception and are not required to keep a record of duty status; drivers who need a record of duty status on no more than 8 days in any 30-day period; drivers in certain driveaway-towaway operations; and drivers of vehicles manufactured before model year 2000, as shown by the VIN on the registration. Carriers may still require an ELD even when the federal rule allows a paper log."
+   }
+  }
+ ]
+}
+</script>
 <meta name="theme-color" content="#0f1114">
 <link rel="canonical" href="https://roadreadycrew.com/articles/eld-hours-of-service-basics.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="preload" href="../fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Road Ready Crew">
@@ -70,7 +121,10 @@
 <meta property="og:description" content="CDL hours of service limits for property-carrying drivers: 11-hour driving, 14-hour window, 30-minute break, 60/70-hour weekly limit, 34-hour restart, sleeper-berth split, short-haul and adverse-conditions exceptions. Sourced to FMCSA and 49 CFR 395.">
 <meta property="og:url" content="https://roadreadycrew.com/articles/eld-hours-of-service-basics.html">
 <meta property="og:image" content="https://roadreadycrew.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://roadreadycrew.com/img/og.png">
 <script defer src="../main.js"></script>
 </head>
 <body>
@@ -123,7 +177,7 @@
 
 <p>Your first weeks with a CDL-A, nobody cares how fast you back into a dock as much as whether your logs are clean. CDL hours of service rules are the federal limits on how long you can drive and work before you have to rest. Your electronic logging device (ELD) records that time. Learn both early and you'll avoid violations, out-of-service orders and arguments with dispatch.</p>
 
-<p>This guide covers the federal rules for <strong>property-carrying</strong> drivers (freight, not passengers) running interstate. It's a plain-English summary, not legal advice. The official sources are the <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" target="_blank" rel="noopener">FMCSA Summary of Hours of Service Regulations</a>, FMCSA's <a href="https://www.fmcsa.dot.gov/regulations/hours-of-service" target="_blank" rel="noopener">hours of service page</a>, <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.3" target="_blank" rel="noopener">49 CFR 395.3</a> (the daily and weekly limits) and <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.1" target="_blank" rel="noopener">49 CFR 395.1</a> (the exceptions, including sleeper berth, short-haul and adverse conditions). FMCSA also publishes an <a href="https://www.fmcsa.dot.gov/regulations/hours-service/interstate-truck-drivers-guide-hours-service" target="_blank" rel="noopener">Interstate Truck Driver's Guide to Hours of Service</a> with worked examples. Some states have their own rules for intrastate driving, and your carrier may have stricter policies.</p>
+<p>This guide covers the federal rules for <strong>property-carrying</strong> drivers (freight, not passengers) running interstate. It's a plain-English summary, not legal advice. The official sources are the <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" target="_blank" rel="noopener">FMCSA Summary of Hours of Service Regulations</a>, FMCSA's <a href="https://www.fmcsa.dot.gov/regulations/hours-of-service" target="_blank" rel="noopener">hours of service page</a>, <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.3" target="_blank" rel="noopener">49 CFR 395.3</a> (the daily and weekly limits) and <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.1" target="_blank" rel="noopener">49 CFR 395.1</a> (the exceptions, including sleeper berth, short-haul and adverse conditions). FMCSA also publishes an <a href="https://www.fmcsa.dot.gov/regulations/hours-service/interstate-truck-drivers-guide-hours-service" target="_blank" rel="noopener">Interstate Truck Driver's Guide to Hours of Service</a> with worked examples. Some states have their own rules for intrastate driving — Florida's official limits are summarized below — and your carrier may have stricter policies.</p>
 
 <h2>CDL Hours of Service Rules at a Glance</h2>
 <p>These are the main property-carrying limits most interstate CDL-A drivers run under. The sections below explain each one.</p>
@@ -187,7 +241,30 @@
 
 <h2>What an ELD Does</h2>
 <p>Most interstate drivers who must keep records of duty status have to use an ELD. The device connects to the truck's engine and automatically records driving time, so you can't fudge driving hours. You still pick your other duty statuses (off duty, sleeper berth, on duty not driving) and certify your logs. At a roadside inspection, the officer can view your logs on the screen or have them transferred.</p>
-<p>There are exceptions. Drivers who use the short-haul exception, drivers who keep logs for no more than 8 days in any 30-day period, driveaway-towaway operations, and trucks with engines older than model year 2000 aren't required to use an ELD. See <a href="https://www.fmcsa.dot.gov/hours-service/elds/electronic-logging-devices" target="_blank" rel="noopener">FMCSA's ELD page</a> for the full rule.</p>
+<h2>ELD Exemptions</h2>
+<p>The federal ELD rule applies to most motor carriers and drivers who must keep a record of duty status under 49 CFR 395.8. Under <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8" target="_blank" rel="noopener">49 CFR 395.8(a)(1)(ii)</a>, a motor carrier may have a driver record duty status manually, rather than use an ELD, if the driver is operating a commercial motor vehicle:</p>
+<ul>
+<li>in a manner requiring completion of a record of duty status on not more than 8 days within any 30-day period;</li>
+<li>in a driveaway-towaway operation in which the vehicle being driven is part of the shipment being delivered;</li>
+<li>in a driveaway-towaway operation in which the vehicle being transported is a motor home or a recreation vehicle trailer; or</li>
+<li>that was manufactured before model year 2000, as reflected in the vehicle identification number as shown on the vehicle's registration.</li>
+</ul>
+<p>Separately, drivers who qualify for a short-haul exception in 49 CFR 395.1(e) are exempt from the record-of-duty-status rules in 395.8, so they are not required to use an ELD; the carrier keeps time records instead. <a href="https://www.fmcsa.dot.gov/hours-service/elds/general-information-about-eld-rule" target="_blank" rel="noopener">FMCSA's general information on the ELD rule</a> lists that short-haul exception alongside the 8-day, driveaway-towaway, and pre-2000 exceptions. See also <a href="https://www.fmcsa.dot.gov/hours-service/elds/electronic-logging-devices" target="_blank" rel="noopener">FMCSA's ELD page</a>. A carrier may still require an ELD even when the federal rule allows a paper log. If you think an exception applies to your seat, get it from the carrier in writing and keep the official citations handy.</p>
+
+<h2>Florida and Other State Intrastate Hours of Service</h2>
+<p>The limits in the sections above are the federal rules for interstate property-carrying drivers. They apply when you are in interstate commerce, including when you are driving in Florida on an interstate run. Under section 316.302(1)(a) of the 2026 Florida Statutes, owners and drivers of commercial motor vehicles operated on Florida's public highways in interstate commerce are subject to 49 CFR parts 382&ndash;386 and 390&ndash;397.</p>
+<p>If you operate a commercial motor vehicle solely in intrastate commerce, the state you are running in may have its own hours-of-service rules. This section covers only what official Florida sources currently say. It is not legal advice, and it is not a list of every state's intrastate limits. If you run only inside another state, check that state's official motor-carrier or highway-patrol page, or ask the carrier to show you the rule they are using.</p>
+<p>For a person who operates a commercial motor vehicle solely in intrastate commerce and is not transporting hazardous material in amounts that require placarding, Florida law says you need not comply with the federal daily and weekly limits in 49 CFR 395.3. Instead, <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399%2F0316%2FSections%2F0316.302.html" target="_blank" rel="noopener">section 316.302(2) of the 2026 Florida Statutes</a> &mdash; which <a href="https://www.flhsmv.gov/florida-highway-patrol/commercial-vehicle-enforcement/safety-enforcement/florida-hours-of-service-rules/" target="_blank" rel="noopener">FLHSMV's Florida hours-of-service page</a> also summarizes &mdash; sets these limits, except as provided in 49 CFR 395.1:</p>
+<ul>
+<li>You may not drive more than 12 hours following 10 consecutive hours off duty.</li>
+<li>You may not drive after the end of the 16th hour after coming on duty following 10 consecutive hours off duty.</li>
+<li>You may not drive after having been on duty more than 70 hours in any period of 7 consecutive days, or more than 80 hours in any period of 8 consecutive days if the motor carrier operates every day of the week.</li>
+<li>Thirty-four consecutive hours off duty ends that 7- or 8-day period.</li>
+</ul>
+<p>Those Florida daily and weekly limits do not apply to drivers of utility service vehicles as defined in 49 CFR 395.2. The weekly limit also does not apply to certain harvest-period moves of unprocessed agricultural products, livestock, livestock feed, or related farm supplies, as set out in the statute.</p>
+<p>Florida also has a short-radius recordkeeping provision. A person who operates a commercial motor vehicle solely in intrastate commerce, is not transporting placarded hazardous material, and stays within a 150 air-mile radius of the location where the vehicle is based need not comply with 49 CFR 395.8 and 395.11 if the requirements of 49 CFR 395.1(e)(1)(iii) and (iv) are met. FLHSMV's hours-of-service page states that drivers who do not exceed a 150 air-mile radius and are not hauling placarded hazmat are exempt from maintaining a log book, and that drivers not released from duty within 14 hours must document driving time. Because section 316.302(2) is written as &ldquo;except as provided in 49 CFR 395.1,&rdquo; FLHSMV also states that drivers may use the sleeper-berth provisions in 49 CFR 395.1 to meet the 10 hours of rest under the intrastate rules, including a split sleeper.</p>
+
+
 
 <h2>Habits That Keep New Drivers Out of Trouble</h2>
 <ul>
@@ -198,6 +275,14 @@
 <li><strong>Ask about detention and HOS before you take a job.</strong> A carrier that respects your clock makes life easier.</li>
 <li><strong>Keep your DOT medical card current.</strong> A clean log does not help if your certificate has expired. See <a href="dot-medical-card-basics.html">DOT medical card basics for CDL drivers</a>.</li>
 </ul>
+
+<h2>Frequently Asked Questions</h2>
+<div class="faq">
+<details><summary>How many hours can a CDL driver drive per day?</summary><p>For interstate property-carrying drivers, there is not one single hours-per-day number. After 10 consecutive hours off duty, you may drive a maximum of 11 hours, and you may not drive after the 14th consecutive hour from coming on duty. Off-duty time during the day does not extend that 14-hour window. You also may not keep driving if more than 8 hours of driving have passed without a consecutive 30-minute interruption. The 60/70-hour weekly limits still apply.</p></details>
+<details><summary>Does the ELD 30-minute break have to be off duty?</summary><p>No. Under 49 CFR 395.3(a)(3)(ii), the 30-minute interruption can be off duty, sleeper berth, on-duty not driving, or a combination of those, as long as it is 30 minutes in a row. Short breaks cannot be added together. Drivers who qualify for a short-haul exception in 395.1(e)(1) or (e)(2) are excepted from this break requirement.</p></details>
+<details><summary>Do Florida intrastate drivers follow the same 11- and 14-hour limits?</summary><p>Not if they operate a commercial motor vehicle solely in intrastate commerce and are not transporting hazardous material in amounts that require placarding. In that case, Florida law and FLHSMV set a 12-hour driving limit and a 16-hour window after 10 consecutive hours off duty, and a 70/80-hour weekly limit, except as provided in 49 CFR 395.1. Interstate work in Florida still follows the federal 11- and 14-hour rules.</p></details>
+<details><summary>Who is exempt from using an ELD?</summary><p>Drivers who qualify for a short-haul exception and are not required to keep a record of duty status; drivers who need a record of duty status on no more than 8 days in any 30-day period; drivers in certain driveaway-towaway operations; and drivers of vehicles manufactured before model year 2000, as shown by the VIN on the registration. Carriers may still require an ELD even when the federal rule allows a paper log.</p></details>
+</div>
 
 <h2>Find a Carrier That Runs Legal</h2>
 <p>Road Ready Crew is trucker-run. We match CDL-A drivers with carriers that are straight about home time and pay. Carriers pay us. Drivers never pay. When you're ready to compare seats, see our <a href="/jobs/">current CDL-A jobs</a>, or <a href="/drivers.html">tell us what kind of run you're looking for on our drivers page</a>.</p>
